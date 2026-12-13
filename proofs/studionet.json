@@ -1,0 +1,360 @@
+{
+  "network": "studionet",
+  "revision": "f4d4881849766153973b60e86bdae866aafc477c",
+  "source_sha256": "38ef98176e9c314ee162692eace43df417fdcfd7ae0ff9bc0554af3712c738e4",
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0xeA62C73F3fdF7D21E00b6a66831Be3F86B21153a",
+      "test_fee_deposit_wei": "25000000000002588",
+      "evm_hash": "0x9aa539f5abbe5048030516a6a3306e200e6d80d550bedcb7d02b9879d9c62cad",
+      "hash": "0x9aa539f5abbe5048030516a6a3306e200e6d80d550bedcb7d02b9879d9c62cad",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5
+    },
+    {
+      "label": "summer",
+      "sender": "0xf053AE9A615DDc6629B82A3Ba41beC5EE68e8DA6",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0x5d26eac5829b28dbcc9dba17f7c9b584d6c1d021a8af16e1daff50d71dc5d9fd",
+      "hash": "0x5d26eac5829b28dbcc9dba17f7c9b584d6c1d021a8af16e1daff50d71dc5d9fd",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "daily_surplus": 21470,
+        "demand": 2500,
+        "evidence": {
+          "day": "2024-06-21",
+          "grid_e4": [
+            405000,
+            -37500
+          ],
+          "site": "MAD",
+          "supply": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            650,
+            2130,
+            4030,
+            5900,
+            7730,
+            8470,
+            9040,
+            8140,
+            9190,
+            8420,
+            7100,
+            5370,
+            3460,
+            1590,
+            240,
+            0,
+            0,
+            0
+          ],
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.42&longitude=-3.7&start_date=2024-06-21&end_date=2024-06-21&hourly=shortwave_radiation&timezone=GMT&models=era5"
+        },
+        "plan": {
+          "bottleneck": [
+            19,
+            13
+          ],
+          "capacity": 27880,
+          "spill": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            430,
+            6690,
+            5920,
+            4600,
+            2870,
+            960,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "cyclic",
+          "trace": [
+            17210,
+            14710,
+            12210,
+            9710,
+            7210,
+            4710,
+            2220,
+            370,
+            0,
+            1530,
+            4930,
+            10160,
+            16130,
+            22670,
+            27880,
+            27880,
+            27880,
+            27880,
+            27880,
+            27880,
+            26970,
+            24710,
+            22210,
+            19710,
+            17210
+          ]
+        }
+      }
+    },
+    {
+      "label": "winter",
+      "sender": "0xDD7B89FCb7F8E74E32AB7628aC7b70cAD2547C95",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0x5e9f4f475c4e226ebe594ebfb6a679bf951ac865f9b52443af99ba2756beba1f",
+      "hash": "0x5e9f4f475c4e226ebe594ebfb6a679bf951ac865f9b52443af99ba2756beba1f",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "daily_surplus": -35390,
+        "demand": 2500,
+        "evidence": {
+          "day": "2024-12-21",
+          "grid_e4": [
+            405000,
+            -37500
+          ],
+          "site": "MAD",
+          "supply": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            50,
+            970,
+            2400,
+            3570,
+            4300,
+            4420,
+            3960,
+            2990,
+            1640,
+            310,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.42&longitude=-3.7&start_date=2024-12-21&end_date=2024-12-21&hourly=shortwave_radiation&timezone=GMT&models=era5"
+        },
+        "plan": {
+          "shortfall": 35390,
+          "status": "energy_shortfall"
+        }
+      }
+    }
+  ],
+  "contract": "0x6d3C0e48f9AF71285b51C6A79A1ee1305e95ba9a",
+  "readback": {
+    "studies": [
+      {
+        "daily_surplus": 21470,
+        "demand": 2500,
+        "evidence": {
+          "day": "2024-06-21",
+          "grid_e4": [
+            405000,
+            -37500
+          ],
+          "site": "MAD",
+          "supply": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            650,
+            2130,
+            4030,
+            5900,
+            7730,
+            8470,
+            9040,
+            8140,
+            9190,
+            8420,
+            7100,
+            5370,
+            3460,
+            1590,
+            240,
+            0,
+            0,
+            0
+          ],
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.42&longitude=-3.7&start_date=2024-06-21&end_date=2024-06-21&hourly=shortwave_radiation&timezone=GMT&models=era5"
+        },
+        "plan": {
+          "bottleneck": [
+            19,
+            13
+          ],
+          "capacity": 27880,
+          "spill": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            430,
+            6690,
+            5920,
+            4600,
+            2870,
+            960,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "cyclic",
+          "trace": [
+            17210,
+            14710,
+            12210,
+            9710,
+            7210,
+            4710,
+            2220,
+            370,
+            0,
+            1530,
+            4930,
+            10160,
+            16130,
+            22670,
+            27880,
+            27880,
+            27880,
+            27880,
+            27880,
+            27880,
+            26970,
+            24710,
+            22210,
+            19710,
+            17210
+          ]
+        }
+      },
+      {
+        "daily_surplus": -35390,
+        "demand": 2500,
+        "evidence": {
+          "day": "2024-12-21",
+          "grid_e4": [
+            405000,
+            -37500
+          ],
+          "site": "MAD",
+          "supply": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            50,
+            970,
+            2400,
+            3570,
+            4300,
+            4420,
+            3960,
+            2990,
+            1640,
+            310,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.42&longitude=-3.7&start_date=2024-12-21&end_date=2024-12-21&hourly=shortwave_radiation&timezone=GMT&models=era5"
+        },
+        "plan": {
+          "shortfall": 35390,
+          "status": "energy_shortfall"
+        }
+      }
+    ],
+    "checks": [
+      {
+        "day": "2024-06-21",
+        "capacity": 27879,
+        "result": {
+          "fits": false,
+          "gap": -1,
+          "reason": "capacity"
+        }
+      },
+      {
+        "day": "2024-06-21",
+        "capacity": 27880,
+        "result": {
+          "fits": true,
+          "gap": 0,
+          "reason": "capacity"
+        }
+      },
+      {
+        "day": "2024-12-21",
+        "capacity": 1000000,
+        "result": {
+          "fits": false,
+          "gap": 35390,
+          "reason": "energy_shortfall"
+        }
+      }
+    ]
+  }
+}

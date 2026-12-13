@@ -6,6 +6,8 @@
 
 [Contract](contracts/solar_buffer.py) · [Tests](tests/direct) · [Submission](SUBMISSION.md)
 
+[StudioNet contract](https://explorer-studio.genlayer.com/address/0x6d3C0e48f9AF71285b51C6A79A1ee1305e95ba9a) · [Finalized proof](proofs/studionet.json) · [Hosted verification](https://github.com/gabrieladash123-bit/solar-buffer/actions/runs/49145958506)
+
 SolarBuffer turns a public irradiance profile into a capacity bound for a constant hourly load. Each deployment fixes a site and demand. Anyone can publish a study for a UTC date. The result either proves an exact minimum capacity or identifies a daily energy deficit that rules out a repeating schedule at any capacity.
 
 ```mermaid
@@ -43,6 +45,12 @@ The Madrid instance uses a demand of 250 Wh/m² per hour.
 
 The independent verifier uses a binary search over capacity and tests whether each candidate admits a repeating charge trace. The live threshold queries probe the exact summer minimum, one unit below it, and a large capacity on the winter day.
 
+| Finalized StudioNet transaction | Agree votes |
+| --- | ---: |
+| [Deploy](https://explorer-studio.genlayer.com/tx/0x9aa539f5abbe5048030516a6a3306e200e6d80d550bedcb7d02b9879d9c62cad) | 3/5 |
+| [Publish summer study](https://explorer-studio.genlayer.com/tx/0x5d26eac5829b28dbcc9dba17f7c9b584d6c1d021a8af16e1daff50d71dc5d9fd) | 3/5 |
+| [Publish winter study](https://explorer-studio.genlayer.com/tx/0x5e9f4f475c4e226ebe594ebfb6a679bf951ac865f9b52443af99ba2756beba1f) | 3/5 |
+
 ## Reproduce
 
 ```sh
@@ -52,4 +60,7 @@ genvm-lint check contracts/solar_buffer.py
 python -m pytest tests/direct -q
 npm ci
 npm run preflight
+npm run verify
 ```
+
+`npm run verify` independently fetches the two profiles and checks the deployed source, three finalized receipts, two live studies, and three capacity queries. [GenVM lint and eight tests](https://github.com/gabrieladash123-bit/solar-buffer/actions/runs/49145754223)
